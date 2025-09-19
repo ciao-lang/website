@@ -30,7 +30,7 @@ Ciao can [**install natively**](install.html) in your operating system
 or [**run in the browser**](/playground/index.html) without
 installation.
 
-```ciao_runnable
+```ciao {runnable}
 %! \begin{miniplayground}
 % Edit me!
 % Code is loaded on the fly.

@@ -1,6 +1,6 @@
 \title Bundles
 
-```ciao_runnable
+```ciao {runnable}
 %! \begin{dynpreview}
 {
   "render_pred": "bundles_dyn:render",
