@@ -77,7 +77,6 @@ info(ciaopp,deps(ciaodbg)).
 info(ciaopp,deps(ciaopp_testgen)).
 info(ciaopp,deps(typeslib)).
 info(ciaopp,deps(ciao_ppl)).
-info(ciaopp,deps(ciao_gsl)).
 info(ciaopp,deps(ciaopp_fpnum)).
 info(ciaopp,deps(ciaopp_bshare)).
 info(ciaopp,deps(ciaopp_llvm)).
@@ -722,28 +721,6 @@ Some examples of the use of TCLP with different constraint domains are included 
 Other examples related with a framework available in this bundler are included under a specific directory of its corresponding directory (e.g., see `tclp_aggregate/example` for examples of the tclp_aggregate framework).
 ")).
 info(tclp,url('https://github.com/ciao-lang/tclp')).
-bundle(ciao_gsl).
-info(ciao_gsl,tags([])).
-info(ciao_gsl,title("Ciao bindings for GSL")).
-info(ciao_gsl,desc("# Ciao bindings for GSL
-
-This bundle implements the Ciao bindings for the
-[The GNU Scientific Library (GSL)](https://www.gnu.org/software/gsl/).
-The GSL provides a large number of mathematical routines. See the
-original documentation for more details.
-
-NOTE: These bindings cover only a subset of the functionality provided
-by GSL. If you need any functionality that is missing here, please
-request it to the maintainers of these bindings.
-
-Usage (this will install third-party code if missing):
-```
-$ ciao get ciao_gsl
-```
-
-")).
-info(ciao_gsl,deps(ciaomath)).
-info(ciao_gsl,url('https://github.com/ciao-lang/ciao_gsl')).
 bundle(deepfind).
 info(deepfind,tags([])).
 info(deepfind,title("Code search based on abstract interpretation")).
