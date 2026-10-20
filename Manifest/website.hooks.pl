@@ -53,7 +53,7 @@ gen_static_html :-
 % ---------------------------------------------------------------------------
 
 :- use_module(library(bundle/bundle_paths), [bundle_path/3]).
-:- use_module(ciaobld(builder_aux), [generate_config_auto/2]).
+:- use_module(ciaobld(builder_aux), [generate_config_auto/3]).
 
 '$builder_hook'(prepare_build_bin) :-
     ConfigFile = ~bundle_path(website, 'src/website_config_auto.pl'),
@@ -61,4 +61,4 @@ gen_static_html :-
     %     ciaoviz % (for catalog_ui)
     % ],
     HasBundles = [],
-    generate_config_auto(ConfigFile, HasBundles).
+    generate_config_auto(ConfigFile, website, HasBundles).
