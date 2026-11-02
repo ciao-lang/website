@@ -7,7 +7,7 @@
 :- use_module(ciaobld(third_party_custom)).
 
 % (hook)
-'$builder_hook'(custom_run(fetch_externals, [])) :- !,
+custom_run(fetch_externals, []) :- !,
     true.
     %third_party_custom_install(website).
 
@@ -27,7 +27,7 @@
 :- use_module(ciaobld(site_aux)).
 
 % (hook)
-'$builder_hook'(custom_run(dist, [])) :- !,
+custom_run(dist, []) :- !,
     site_build.
 
 site_build :-
@@ -55,7 +55,8 @@ gen_static_html :-
 :- use_module(library(bundle/bundle_paths), [bundle_path/3]).
 :- use_module(ciaobld(builder_aux), [generate_config_auto/3]).
 
-'$builder_hook'(prepare_build_bin) :-
+% (hook)
+prepare_build_bin :-
     ConfigFile = ~bundle_path(website, 'src/website_config_auto.pl'),
     % HasBundles = [
     %     ciaoviz % (for catalog_ui)
