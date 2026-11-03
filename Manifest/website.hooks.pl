@@ -11,11 +11,11 @@ custom_run(fetch_externals, []) :- !,
     true.
     %third_party_custom_install(website).
 
-%m_bundle_foreign_dep(website, cmd, 'node', 'Node (http://nodejs.org)').
-%m_bundle_foreign_dep(website, cmd, 'npm', 'NPM (http://www.npmjs.com)').
+%foreign_dep(cmd, 'node', 'Node (http://nodejs.org)').
+%foreign_dep(cmd, 'npm', 'NPM (http://www.npmjs.com)').
 % Some web fonts
-%m_bundle_foreign_dep(website, npm, 'source-sans-pro', 'https://github.com/adobe-fonts/source-sans-pro').
-%m_bundle_foreign_dep(website, npm, 'source-code-pro', 'https://github.com/adobe-fonts/source-code-pro').
+%foreign_dep(npm, 'source-sans-pro', 'https://github.com/adobe-fonts/source-sans-pro').
+%foreign_dep(npm, 'source-code-pro', 'https://github.com/adobe-fonts/source-code-pro').
 
 % ---------------------------------------------------------------------------
 
