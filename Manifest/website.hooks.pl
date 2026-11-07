@@ -4,12 +4,12 @@
 
 % ---------------------------------------------------------------------------
 
-:- use_module(ciaobld(third_party_custom)).
+:- use_module(ciaobld(foreign_custom)).
 
 % (hook)
 custom_run(fetch_externals, []) :- !,
     true.
-    %third_party_custom_install(website).
+    %foreign_custom_install(website).
 
 %foreign_dep(cmd, 'node', 'Node (http://nodejs.org)').
 %foreign_dep(cmd, 'npm', 'NPM (http://www.npmjs.com)').
