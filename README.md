@@ -23,7 +23,6 @@ prepare the website files under `CIAOROOT/build/site/` directory.
 
 You can build and install the website with:
 ```
-ciao custom_run website fetch_externals
 ciao build --bin website
 ciao build --grade=wasm website
 ciao install --grade=wasm website

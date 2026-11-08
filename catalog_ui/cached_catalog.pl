@@ -133,7 +133,7 @@ client layer.
 Steps to build this bundle:
 
  - Install the `ciaowasm` bundle (see `ciaowasm/README.md`)
- - Install external dependencies: `ciao custom_run ciao_playground fetch_externals`
+ - Install external dependencies: `ciao foreign:install ciao_playground`
    (which use [NPM](https://www.npmjs.com/))
  - Prepare and pack bundles at the `build/site/` area:
 ```
@@ -499,10 +499,11 @@ Additionally this bundle contains support libraries for building
 
 ## Build
     
-This code depends on some third-party tools and libraries. You can use
-this script to install them:
+This code depends on some third-party tools and libraries (Node and
+npm packages). The build installs the npm packages (with npm, which
+needs the network the first time); to install them before building:
 ```	
-$ ciao custom_run . fetch_externals
+$ ciao foreign:install .
 ```
 Then you can build the bundle with:
 ```	
@@ -614,13 +615,12 @@ dependencies and prepare the website files under
 
 First make sure that the `wui` bundle is built and installed:
 ```
-ciao custom_run wui fetch_externals
+ciao foreign:install wui
 ciao build --bin wui
 ciao custom_run wui dist
 ```
 Then build and install the website:
 ```
-ciao custom_run website fetch_externals
 ciao build --bin website
 ciao custom_run website dist
 ```
@@ -968,10 +968,11 @@ It supports the following backends:
 
 ## Build
     
-This code depends on some third-party tools and libraries. You can use
-this script to install them:
+This code depends on some third-party tools and libraries (Node and
+npm packages). The build installs the npm packages (with npm, which
+needs the network the first time); to install them before building:
 ```	
-$ ciao custom_run . fetch_externals
+$ ciao foreign:install .
 ```
 Then you can build the bundle with:
 ```	

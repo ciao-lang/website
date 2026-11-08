@@ -4,18 +4,16 @@
 
 % ---------------------------------------------------------------------------
 
-:- use_module(ciaobld(foreign_custom)).
-
-% (hook)
-custom_run(fetch_externals, []) :- !,
-    true.
-    %foreign_custom_install(website).
-
-%foreign_dep(cmd, 'node', 'Node (http://nodejs.org)').
-%foreign_dep(cmd, 'npm', 'NPM (http://www.npmjs.com)').
-% Some web fonts
-%foreign_dep(npm, 'source-sans-pro', 'https://github.com/adobe-fonts/source-sans-pro').
-%foreign_dep(npm, 'source-code-pro', 'https://github.com/adobe-fonts/source-code-pro').
+% foreign_dep(node) {
+%     cmd(node).
+%     comment("Node (http://nodejs.org)").
+% }.
+% foreign_dep(npm_packages) {
+%     build_system(npm).
+%     % Some web fonts
+%     package('source-sans-pro'). % https://github.com/adobe-fonts/source-sans-pro
+%     package('source-code-pro'). % https://github.com/adobe-fonts/source-code-pro
+% }.
 
 % ---------------------------------------------------------------------------
 
