@@ -41,9 +41,8 @@ gen_static_html :-
     Dist = ~site_root_dir,
     mkpath(Dist),
     working_directory(Old, Dist),
-    % Do not do a realclean or you will lose any stored documentation 
+    % Do not do a --clean or you will lose any stored documentation 
     OutDirOpt = ~atom_concat('--output_dir=', Dist),
-    invoke_lpdoc([OutDirOpt, '--realclean', Settings]), % temporary?
     invoke_lpdoc([OutDirOpt, '--clean', Settings]), % temporary?
     invoke_lpdoc([OutDirOpt, '-t', 'html', Settings]),
     working_directory(_, Old).
