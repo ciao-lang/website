@@ -41,8 +41,10 @@ gen_static_html :-
     Dist = ~site_root_dir,
     mkpath(Dist),
     working_directory(Old, Dist),
-    % Do not do a --clean or you will lose any stored documentation 
     OutDirOpt = ~atom_concat('--output_dir=', Dist),
+    % Regenerate from scratch.  --clean removes only the files at the top
+    % of the site root that match LPdoc's output names; the manuals stay
+    % (they are in build/doc, linked from the site root's ciao/build/doc)
     invoke_lpdoc([OutDirOpt, '--clean', Settings]), % temporary?
     invoke_lpdoc([OutDirOpt, '-t', 'html', Settings]),
     working_directory(_, Old).
