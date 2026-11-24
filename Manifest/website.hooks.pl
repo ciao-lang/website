@@ -19,8 +19,7 @@
 
 :- use_module(ciaobld(lpdoc_aux), [invoke_lpdoc/1]).
 :- use_module(ciaobld(config_common), [site_root_dir/1]).
-:- use_module(library(system), [working_directory/2]).
-:- use_module(library(system_extra), [mkpath/1]).
+:- use_module(library(system), [working_directory/2, mkpath/1]).
 :- use_module(library(bundle/bundle_paths), [bundle_path/3]).
 :- use_module(ciaobld(site_aux)).
 
