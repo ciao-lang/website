@@ -947,7 +947,6 @@ Install `jsdoc` with `npm install -g jsdoc` (or `npm install
    may be considered as an option but we must study its impact on
    performance (but it is written to be large and slow without `-O3`).
 ")).
-info(ciaowasm,manuals(ciaowasm,'ciaowasm.html')).
 info(ciaowasm,url('https://github.com/ciao-lang/ciaowasm')).
 bundle(ciao_gui).
 info(ciao_gui,tags([])).
